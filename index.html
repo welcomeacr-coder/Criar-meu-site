@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Briefing para Criação de Site</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+font-family:'Inter',sans-serif;
+margin:0;
+min-height:100vh;
+background:linear-gradient(135deg,#020617,#0f172a,#020617);
+color:white;
+display:flex;
+justify-content:center;
+padding:40px 20px;
+}
+
+.container{
+max-width:900px;
+width:100%;
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(14px);
+-webkit-backdrop-filter:blur(14px);
+border:1px solid rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+h1{
+margin-top:0;
+font-weight:600;
+font-size:32px;
+background:linear-gradient(90deg,#3b82f6,#60a5fa);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+h2{
+margin-top:40px;
+font-weight:500;
+color:#60a5fa;
+}
+
+label{
+display:block;
+margin-top:14px;
+font-size:14px;
+color:#cbd5f5;
+}
+
+input,textarea,select{
+width:100%;
+padding:12px 14px;
+margin-top:6px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:10px;
+color:white;
+font-size:14px;
+outline:none;
+transition:all .25s;
+}
+
+input:focus,textarea:focus,select:focus{
+border:1px solid #3b82f6;
+box-shadow:0 0 0 1px #3b82f6;
+}
+
+textarea{min-height:90px;resize:vertical}
+
+.checkbox-group{
+margin-top:10px;
+padding:10px 0;
+}
+
+.checkbox-group label{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:400;
+margin:6px 0;
+color:#e2e8f0;
+}
+
+.checkbox-group input{
+width:auto;
+accent-color:#3b82f6;
+}
+
+button{
+margin-top:40px;
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+background:linear-gradient(90deg,#2563eb,#3b82f6);
+color:white;
+font-size:16px;
+font-weight:500;
+cursor:pointer;
+transition:all .25s;
+box-shadow:0 10px 25px rgba(37,99,235,0.4);
+}
+
+button:hover{
+transform:translateY(-2px);
+box-shadow:0 14px 30px rgba(37,99,235,0.55);
+}
+
+@media (max-width:700px){
+.container{padding:25px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="text-align:center;margin-bottom:20px;">
+<img class="logo" src="logo.jpg" alt="Logo" style="max-width:220px;width:100%;margin-bottom:10px;filter:drop-shadow(0 10px 20px rgba(59,130,246,0.35));">
+</div>
+<h1 style="text-align:center;">Briefing para Criação de Site</h1>
+<form action="https://formspree.io/f/mwvrranr" method="POST">
+
+<h2>1. Informações da Empresa</h2>
+<label>Nome da empresa</label>
+<input type="text" name="empresa">
+
+<label>Nome do responsável</label>
+<input type="text" name="responsavel">
+
+<label>Email</label>
+<input type="email" name="email">
+
+<label>Telefone / WhatsApp</label>
+<input type="text" name="telefone">
+
+<label>Cidade / País</label>
+<input type="text" name="localizacao">
+
+<label>Redes sociais da empresa</label>
+<input type="text" name="redes">
+
+<h2>2. Sobre o Negócio</h2>
+<label>O que sua empresa faz?</label>
+<textarea name="empresa_faz"></textarea>
+
+<label>Há quanto tempo está no mercado?</label>
+<input type="text" name="tempo_mercado">
+
+<label>Principais serviços ou produtos</label>
+<textarea name="servicos"></textarea>
+
+<label>Diferencial da empresa</label>
+<textarea name="diferencial"></textarea>
+
+<h2>3. Objetivo do Site</h2>
+<div class="checkbox-group">
+<label><input type="checkbox" name="objetivo"> Gerar clientes</label>
+<label><input type="checkbox" name="objetivo"> Apresentar a empresa</label>
+<label><input type="checkbox" name="objetivo"> Vender produtos</label>
+<label><input type="checkbox" name="objetivo"> Criar autoridade</label>
+<label><input type="checkbox" name="objetivo"> Captar leads</label>
+</div>
+
+<label>Outro objetivo</label>
+<input type="text" name="objetivo_outro">
+
+<label>O que você espera que as pessoas façam no site?</label>
+<div class="checkbox-group">
+<label><input type="checkbox" name="acao"> Entrar em contato</label>
+<label><input type="checkbox" name="acao"> Comprar</label>
+<label><input type="checkbox" name="acao"> Pedir orçamento</label>
+<label><input type="checkbox" name="acao"> Agendar serviço</label>
+</div>
+
+<h2>4. Público-Alvo</h2>
+<label>Quem são seus clientes ideais?</label>
+<textarea name="clientes"></textarea>
+
+<label>Idade média do público</label>
+<input type="text" name="idade">
+
+<label>Região onde atende</label>
+<input type="text" name="regiao">
+
+<label>Problema que seu produto resolve</label>
+<textarea name="problema"></textarea>
+
+<h2>5. Estrutura do Site</h2>
+<div class="checkbox-group">
+<label><input type="checkbox" name="paginas"> Página Inicial</label>
+<label><input type="checkbox" name="paginas"> Sobre</label>
+<label><input type="checkbox" name="paginas"> Serviços</label>
+<label><input type="checkbox" name="paginas"> Produtos</label>
+<label><input type="checkbox" name="paginas"> Blog</label>
+<label><input type="checkbox" name="paginas"> Portfólio</label>
+<label><input type="checkbox" name="paginas"> Contato</label>
+</div>
+
+<label>Outra página</label>
+<input type="text" name="pagina_extra">
+
+<h2>6. Identidade Visual</h2>
+<div class="checkbox-group">
+<label><input type="checkbox" name="visual"> Possui logotipo</label>
+<label><input type="checkbox" name="visual"> Possui manual de marca</label>
+<label><input type="checkbox" name="visual"> Possui paleta de cores</label>
+<label><input type="checkbox" name="visual"> Tipografia definida</label>
+</div>
+
+<label>Cores preferidas</label>
+<input type="text" name="cores_preferidas">
+
+<label>Cores que não gosta</label>
+<input type="text" name="cores_nao">
+
+<h2>7. Referências</h2>
+<label>Site de referência 1</label>
+<input type="text" name="ref1">
+
+<label>Site de referência 2</label>
+<input type="text" name="ref2">
+
+<label>Site de referência 3</label>
+<input type="text" name="ref3">
+
+<label>O que você gosta nesses sites?</label>
+<textarea name="gosta"></textarea>
+
+<h2>8. Conteúdo</h2>
+<div class="checkbox-group">
+<label><input type="checkbox" name="conteudo"> Possui textos</label>
+<label><input type="checkbox" name="conteudo"> Possui fotos</label>
+<label><input type="checkbox" name="conteudo"> Possui vídeos</label>
+<label><input type="checkbox" name="conteudo"> Possui logo</label>
+</div>
+
+<label>Precisa que criemos o conteúdo?</label>
+<select name="criar_conteudo">
+<option>Sim</option>
+<option>Não</option>
+</select>
+
+<h2>9. Funcionalidades</h2>
+<div class="checkbox-group">
+<label><input type="checkbox" name="func"> Formulário de contato</label>
+<label><input type="checkbox" name="func"> Botão de WhatsApp</label>
+<label><input type="checkbox" name="func"> Blog</label>
+<label><input type="checkbox" name="func"> Área de membros</label>
+<label><input type="checkbox" name="func"> Loja virtual</label>
+<label><input type="checkbox" name="func"> Agendamento online</label>
+<label><input type="checkbox" name="func"> Integração com redes sociais</label>
+</div>
+
+<h2>10. Prazo</h2>
+<label>Quando gostaria que o site estivesse pronto?</label>
+<input type="text" name="prazo">
+
+<h2>11. Investimento</h2>
+<select name="orcamento">
+<option>Até R$1.000</option>
+<option>R$1.000 – R$3.000</option>
+<option>R$3.000 – R$10.000</option>
+</select>
+
+<h2>12. Observações</h2>
+<textarea name="observacoes"></textarea>
+
+<button type="submit">Enviar Briefing</button>
+
+</form>
+</div>
+</body>
+</html>
